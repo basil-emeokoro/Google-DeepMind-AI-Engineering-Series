@@ -1,0 +1,9 @@
+services:
+  probability-visualizer:
+    build:
+      context: ./projects/01_probability_distribution_visualizer
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env.example
+

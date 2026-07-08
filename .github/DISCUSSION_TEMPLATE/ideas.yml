@@ -1,0 +1,10 @@
+body:
+  - type: textarea
+    attributes:
+      label: Idea
+      description: Share a project, tutorial, or improvement idea.
+    validations:
+      required: true
+name: Ideas
+title: "[Idea]: "
+
