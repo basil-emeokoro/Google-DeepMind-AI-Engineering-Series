@@ -22,6 +22,7 @@ Learn the mathematics. Understand the engineering. Build production-ready AI sys
 - [Local Development](#local-development)
 - [Testing](#testing)
 - [Deployment](#deployment)
+- [Project Status](#project-status)
 - [Roadmap](#roadmap)
 - [References](#references)
 - [Citation](#citation)
@@ -40,6 +41,7 @@ Deployment is not complete yet.
 
 - Live demo: `TODO: add deployed Streamlit/Render URL`
 - Project page: [Probability Distribution Visualizer](projects/01_probability_distribution_visualizer/README.md)
+- Project status: [PROJECT_STATUS.md](PROJECT_STATUS.md)
 
 ## Screenshots
 
@@ -97,8 +99,8 @@ articles/             LinkedIn, Medium, and Dev.to article drafts
 ## Installation
 
 ```bash
-git clone <repository-url>
-cd google-deepmind-ai-engineering-series
+git clone https://github.com/basil-emeokoro/Google-DeepMind-AI-Engineering-Series.git
+cd Google-DeepMind-AI-Engineering-Series
 python -m venv .venv
 .venv\Scripts\activate
 cd projects/01_probability_distribution_visualizer
@@ -153,6 +155,10 @@ docker compose up --build
 
 See [docs/deployment-guide.md](docs/deployment-guide.md).
 
+## Project Status
+
+The repository foundation and first app skeleton are complete. Deployment is configured but not live yet. See [PROJECT_STATUS.md](PROJECT_STATUS.md) and [docs/codex-development-log.md](docs/codex-development-log.md) for the current state.
+
 ## Roadmap
 
 - Probability Distribution Visualizer.
@@ -180,7 +186,7 @@ See [docs/deployment-guide.md](docs/deployment-guide.md).
   author = {Emeokoro, Basil},
   title = {Google DeepMind AI Engineering Series},
   year = {2026},
-  url = {TODO: add repository URL}
+  url = {https://github.com/basil-emeokoro/Google-DeepMind-AI-Engineering-Series}
 }
 ```
 
@@ -194,4 +200,3 @@ Basil Emeokoro
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE).
-

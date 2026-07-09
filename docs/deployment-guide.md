@@ -27,6 +27,8 @@ Create a new Render Web Service.
 - Build command: `pip install -r requirements.txt`
 - Start command: `streamlit run app.py --server.port $PORT --server.address 0.0.0.0`
 
+Alternatively, use the root-level `render.yaml` blueprint, which points Render at the first app directory.
+
 Do not mark the app as deployed in the README until the service has a working public URL.
 
 ## Railway
@@ -46,4 +48,3 @@ projects/01_probability_distribution_visualizer/app.py
 ```
 
 Install dependencies from the project requirements file.
-
