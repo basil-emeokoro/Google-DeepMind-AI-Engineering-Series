@@ -22,6 +22,7 @@ Learn the mathematics. Understand the engineering. Build production-ready AI sys
 - [Local Development](#local-development)
 - [Testing](#testing)
 - [Deployment](#deployment)
+- [Learning Labs](#learning-labs)
 - [Project Status](#project-status)
 - [Roadmap](#roadmap)
 - [References](#references)
@@ -154,6 +155,12 @@ docker compose up --build
 ```
 
 See [docs/deployment-guide.md](docs/deployment-guide.md).
+
+## Learning Labs
+
+- [Lab 01: Create Your Own Probability Distribution](Labs/01_Create_Your_Own_Probability_Distribution/README.md)
+
+The lab folders preserve official instructional notebooks and add professional learning notes without providing answer keys.
 
 ## Project Status
 
